@@ -8,7 +8,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 1). On this page, users can upload an image by clicking the select image button, insert an image URL or connect to Google/Pinterest user account.
 
-![Mockup 1](mockup1.jpg)
+![Mockup 1](https://github.com/Mezalfa/Project2Proposal/blob/423d536abe214d0045fd80ce73e422b8659f81cc/mockup1.jpg)
 
 
 
