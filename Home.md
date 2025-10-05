@@ -41,7 +41,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 1.Start
   *  Check user access to the application.
 2. Upload Image
-*  Options:
+  * Options:
       *  Select Image Button
       * Insert Image URL
       *  Connect to Google/Pinterest Account
@@ -49,7 +49,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
        * Image Uploaded: Display uploaded image.
        * Invalid Input: Return to step 2 for the user to try again.
 
-3 Display Uploaded Image
+3. Display Uploaded Image
        * Action: Show the selected image on the page.
 
 4. Click Analyze Button
