@@ -38,9 +38,10 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 `Flow Control Structure`
 
-1.Start
+1.Start:
   *  Check user access to the application.
-2. Upload Image
+
+2. Upload Image:
   * Options:
       *  Select Image Button
       * Insert Image URL
@@ -49,18 +50,18 @@ Our web application allows users to upload or connect their SocialNetwork X acco
        * Image Uploaded: Display uploaded image.
        * Invalid Input: Return to step 2 for the user to try again.
 
-3. Display Uploaded Image
+3. Display Uploaded Image:
        * Action: Show the selected image on the page.
 
-4. Click Analyze Button
+4. Click Analyze Button:
    * Decision Point:
        * If the user clicks "Analyze": Proceed to process the image.
        * If not clicked: Remain on the current screen.
 
-5. Process Photo
+5. Process Photo:
        * Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
 
-6. Display Analysis Results
+6. Display Analysis Results:
 
       * Results Format:
          * Era
@@ -68,8 +69,8 @@ Our web application allows users to upload or connect their SocialNetwork X acco
          * Top-3 Candidates
          * Shopping Tips
 
-7. Store Analysis Data
-       * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
+7. Store Analysis Data:
+        * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
 
-8. End
-       * .Return to step 2 for further analysis or close the application.
+8. End:
+      * Return to step 2 for further analysis or close the application.
