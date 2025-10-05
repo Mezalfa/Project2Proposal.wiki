@@ -14,19 +14,22 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 2). After uploading, the selected image will be displayed as shown below. Users can then click the Analyze button to begin processing.
 
-AfterUpload
+
+![Mockup 2](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup2.jpg)
 
 3).While the system is analyzing the image, the page will look like this:
 
-Analyzing
+
+![Mockup 3](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup3.jpg)
+
 
 4). Finally, the analysis results will be displayed in the following format, including:era, style tags, top-3 candidates, shopping tips...
 
-Resultjpg
+![Mockup 4] (https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup4.jpg)
 
 3. System Diagram
 
-VintageVision
+ ![Systemdiagram] (https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/systemdiagram.jpeg)
 
 4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
 
