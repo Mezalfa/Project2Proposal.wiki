@@ -25,7 +25,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 4). Finally, the analysis results will be displayed in the following format, including:era, style tags, top-3 candidates, shopping tips...
 
-![Mockup 4] (https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup4.jpg)
+![Mockup 4](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup4.jpg)
 
 3. System Diagram
 
