@@ -70,7 +70,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
          * Shopping Tips
 
 7. Store Analysis Data:
-        * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
+       *  Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
 
 8. End:
       * Return to step 2 for further analysis or close the application.
