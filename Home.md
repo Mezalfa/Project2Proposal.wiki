@@ -57,10 +57,10 @@ Our web application allows users to upload or connect their SocialNetwork X acco
        * If the user clicks "Analyze": Proceed to process the image.
        * If not clicked: Remain on the current screen.
 
-5.Process Photo
+5. Process Photo
        * Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
 
-6.Display Analysis Results
+6. Display Analysis Results
 
       * Results Format:
          * Era
