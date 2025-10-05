@@ -6,24 +6,24 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 ## Mockup
 
-1). On this page, users can upload an image by clicking the select image button, insert an image URL or connect to Google/Pinterest user account.
+ ### On this page, users can upload an image by clicking the select image button, insert an image URL or connect to Google/Pinterest user account.
 
 ![Mockup 1](https://github.com/Mezalfa/Project2Proposal/blob/423d536abe214d0045fd80ce73e422b8659f81cc/mockup1.jpg)
 
 
 
-2). After uploading, the selected image will be displayed as shown below. Users can then click the Analyze button to begin processing.
+  ### After uploading, the selected image will be displayed as shown below. Users can then click the Analyze button to begin processing.
 
 
 ![Mockup 2](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup2.jpg)
 
-3).While the system is analyzing the image, the page will look like this:
+  ### While the system is analyzing the image, the page will look like this:
 
 
 ![Mockup 3](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup3.jpg)
 
 
-4). Finally, the analysis results will be displayed in the following format, including:era, style tags, top-3 candidates, shopping tips...
+ ### Finally, the analysis results will be displayed in the following format, including:era, style tags, top-3 candidates, shopping tips...
 
 ![Mockup 4](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup4.jpg)
 
