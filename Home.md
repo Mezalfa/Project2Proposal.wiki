@@ -1,10 +1,10 @@
 Welcome to the Project2Proposal wiki!
 
-1. Project Description
+# Project Description
 
 Our web application allows users to upload or connect their SocialNetwork X account (Pinterest or Google Photos) to analyze images of people’s outfits. The system uses Google Cloud Vision API to detect clothing items, colors, textures, and patterns. The extracted visual data is then passed to Google Gemini API, which classifies the style, era, and fashion influences of each outfit and provides recommendations for purchasing similar clothing items online. The main purpose of the application is to help users identify, understand, and shop for fashion styles seen in their own photos or social media feeds. Users can explore their wardrobe or trending outfits, learn about the era and style, and discover options to purchase similar items. All processed results are stored in a Google-hosted database (Firestore or Datastore), allowing users to maintain a history of analyzed outfits, retrieve past analyses, and track fashion trends over time.
 
-2. Mockup
+## Mockup
 
 1). On this page, users can upload an image by clicking the select image button, insert an image URL or connect to Google/Pinterest user account.
 
@@ -27,11 +27,11 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 ![Mockup 4](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/mockup4.jpg)
 
-3. System Diagram
+## System Diagram
 
 ![Sys](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/systemdiagram.jpeg)
 
-4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
+## Flow of Control Details (steps in processing with technical details - what you are doing/using)
 
 Flow Control Structure
 
