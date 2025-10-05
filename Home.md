@@ -61,11 +61,12 @@ Our web application allows users to upload or connect their SocialNetwork X acco
        * Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
 
 6.Display Analysis Results
-*  Results Format:
-        * Era
-        * Style Tags
-        * Top-3 Candidates
-        * Shopping Tips
+
+      * Results Format:
+         * Era
+         * Style Tags
+         * Top-3 Candidates
+         * Shopping Tips
 
 7. Store Analysis Data
        * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
