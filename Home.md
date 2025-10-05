@@ -45,7 +45,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
       *  Select Image Button
       * Insert Image URL
       *  Connect to Google/Pinterest Account
-> After the user's choice, the following actions can occur:
+   * After the user's choice, the following actions can occur:
        * Image Uploaded: Display uploaded image.
        * Invalid Input: Return to step 2 for the user to try again.
 3 Display Uploaded Image
