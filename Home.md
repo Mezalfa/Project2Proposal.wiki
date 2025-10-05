@@ -29,7 +29,7 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 
 3. System Diagram
 
- ![Systemdiagram] (https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/systemdiagram.jpeg)
+![Sys](https://github.com/Mezalfa/Project2Proposal/blob/7fa4ff4365b2a0a75de4066a702503791772bb3e/systemdiagram.jpeg)
 
 4. Flow of Control Details (steps in processing with technical details - what you are doing/using)
 
