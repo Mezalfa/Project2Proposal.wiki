@@ -39,30 +39,30 @@ Our web application allows users to upload or connect their SocialNetwork X acco
 `Flow Control Structure`
 
 1.Start
-  a. Check user access to the application.
+  *  Check user access to the application.
 2. Upload Image
-> Options:
-      a. Select Image Button
-      b. Insert Image URL
-      c. Connect to Google/Pinterest Account
+*  Options:
+      *  Select Image Button
+      * Insert Image URL
+      *  Connect to Google/Pinterest Account
 > After the user's choice, the following actions can occur:
-      a. Image Uploaded: Display uploaded image.
-      b. Invalid Input: Return to step 2 for the user to try again.
+       * Image Uploaded: Display uploaded image.
+       * Invalid Input: Return to step 2 for the user to try again.
 3 Display Uploaded Image
-a. Action: Show the selected image on the page.
+       * Action: Show the selected image on the page.
 4. Click Analyze Button
-  > Decision Point:
-       a.If the user clicks "Analyze": Proceed to process the image.
-       b.If not clicked: Remain on the current screen.
+   * Decision Point:
+       * If the user clicks "Analyze": Proceed to process the image.
+       * If not clicked: Remain on the current screen.
 5.Process Photo
-a. Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
+       * Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
 6.Display Analysis Results
-> Results Format:
-        a.Era
-        b. Style Tags
-        c. Top-3 Candidates
-        d. Shopping Tips
+*  Results Format:
+        * Era
+        * Style Tags
+        * Top-3 Candidates
+        * Shopping Tips
 7. Store Analysis Data
-       a. Action: Store analysis results along with the photo URL hash in        Google Datastore or Firestore.
-End
-       a.Return to step 2 for further analysis or close the application.
+       * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
+8. End
+       * .Return to step 2 for further analysis or close the application.
