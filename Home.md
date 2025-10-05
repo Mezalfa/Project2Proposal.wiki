@@ -1,5 +1,8 @@
 Welcome to the Project2Proposal wiki!
 
+
+#[View Project2 pdf proposal here](https://github.com/Mezalfa/Project2Proposal/blob/013a38e1389623a47d87fa302596d87b658424f5/Project2proposal.pdf)
+
 # Project Description
 
 Our web application allows users to upload or connect their SocialNetwork X account (Pinterest or Google Photos) to analyze images of people’s outfits. The system uses Google Cloud Vision API to detect clothing items, colors, textures, and patterns. The extracted visual data is then passed to Google Gemini API, which classifies the style, era, and fashion influences of each outfit and provides recommendations for purchasing similar clothing items online. The main purpose of the application is to help users identify, understand, and shop for fashion styles seen in their own photos or social media feeds. Users can explore their wardrobe or trending outfits, learn about the era and style, and discover options to purchase similar items. All processed results are stored in a Google-hosted database (Firestore or Datastore), allowing users to maintain a history of analyzed outfits, retrieve past analyses, and track fashion trends over time.
