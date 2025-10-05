@@ -48,21 +48,27 @@ Our web application allows users to upload or connect their SocialNetwork X acco
    * After the user's choice, the following actions can occur:
        * Image Uploaded: Display uploaded image.
        * Invalid Input: Return to step 2 for the user to try again.
+
 3 Display Uploaded Image
        * Action: Show the selected image on the page.
+
 4. Click Analyze Button
    * Decision Point:
        * If the user clicks "Analyze": Proceed to process the image.
        * If not clicked: Remain on the current screen.
+
 5.Process Photo
        * Action: Use Google Vision API and Google Gemini to analyze the uploaded photo.
+
 6.Display Analysis Results
 *  Results Format:
         * Era
         * Style Tags
         * Top-3 Candidates
         * Shopping Tips
+
 7. Store Analysis Data
        * Action: Store analysis results along with the photo URL hash in Google Datastore or Firestore.
+
 8. End
        * .Return to step 2 for further analysis or close the application.
